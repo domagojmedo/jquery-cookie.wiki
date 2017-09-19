@@ -1,1 +1,1 @@
-[Test](netgiro://test?url=random-guid)
+[Test](https://netgiro.is)
