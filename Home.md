@@ -1,0 +1,1 @@
+[Test](netgiro://test?url=random-guid)
