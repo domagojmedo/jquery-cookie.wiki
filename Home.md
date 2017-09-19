@@ -1,1 +1,1 @@
-[Test](https://netgiro.is)
+[Test](https://netgiro.is?url=some-test-guid)
